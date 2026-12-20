@@ -1,0 +1,25 @@
+Nabd public demo - image credits
+Photos from Pexels (illustrations are original) (Pexels License: free to use, modification allowed, no attribution required).
+
+file | size | pexels photo
+01-hero-bg.jpg | 1600x900 | https://www.pexels.com/photo/green-gradient-background-7130565/
+02-featured-1-morning.jpg | 740x493 | https://www.pexels.com/photo/alarm-clock-on-a-table-6940873/
+03-featured-2-workout.jpg | 740x493 | https://www.pexels.com/photo/white-running-shoes-on-green-grass-at-sunset-29499910/
+04-featured-3-focus.jpg | 740x493 | original illustration made for this project (SVG, no license needed)
+05-featured-4-reading.jpg | 740x493 | original illustration made for this project (SVG, no license needed)
+06-featured-5-hydration.jpg | 740x493 | https://www.pexels.com/photo/a-water-bottle-on-the-floor-8033043/
+07-featured-6-sleep.jpg | 740x493 | https://www.pexels.com/photo/14495881/
+08-why-choose-us.jpg | 700x900 | https://www.pexels.com/photo/workplace-with-laptop-and-opened-notebook-with-pen-5712142/
+09-stats-bg.jpg | 1600x600 | https://www.pexels.com/photo/gradient-background-with-bright-multicolored-lights-7130478/
+10-testimonials-bg.jpg | 1600x800 | https://www.pexels.com/photo/blue-and-purple-gradient-background-7130552/
+11-avatar-1.jpg | 160x160 | original illustration made for this project (SVG, no license needed)
+12-avatar-2.jpg | 160x160 | original illustration made for this project (SVG, no license needed)
+13-team-1.jpg | 500x500 | original illustration made for this project (SVG, no license needed)
+14-team-2.jpg | 500x500 | original illustration made for this project (SVG, no license needed)
+15-team-3.jpg | 500x500 | original illustration made for this project (SVG, no license needed)
+16-news-1.jpg | 600x400 | original illustration made for this project (SVG, no license needed)
+17-news-2.jpg | 600x400 | original illustration made for this project (SVG, no license needed)
+18-news-3.jpg | 600x400 | https://www.pexels.com/photo/30426516/
+19-footer.jpg | 600x400 | https://www.pexels.com/photo/laptop-and-smart-phone-on-a-desk-5240018/
+
+Note: the people in the photos are stock models, not real team members or clients.
